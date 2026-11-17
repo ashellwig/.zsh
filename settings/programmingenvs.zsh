@@ -6,11 +6,11 @@
 # --- Perl [Language] ---
 # CPAN
 ## Environment Variables
-#PATH="/home/ahellwig/perl5/bin${PATH:+:${PATH}}"; export PATH;
-#PERL5LIB="/home/ahellwig/perl5/lib/perl5${PERL5LIB:+:${PERL5LIB}}"; export PERL5LIB;
-#PERL_LOCAL_LIB_ROOT="/home/ahellwig/perl5${PERL_LOCAL_LIB_ROOT:+:${PERL_LOCAL_LIB_ROOT}}"; export PERL_LOCAL_LIB_ROOT;
-#PERL_MB_OPT="--install_base \"/home/ahellwig/perl5\""; export PERL_MB_OPT;
-#PERL_MM_OPT="INSTALL_BASE=/home/ahellwig/perl5"; export PERL_MM_OPT;
+PATH="/${HOME}/perl5/bin${PATH:+:${PATH}}"; export PATH;
+PERL5LIB="/${HOME}/perl5/lib/perl5${PERL5LIB:+:${PERL5LIB}}"; export PERL5LIB;
+PERL_LOCAL_LIB_ROOT="/${HOME}/perl5${PERL_LOCAL_LIB_ROOT:+:${PERL_LOCAL_LIB_ROOT}}"; export PERL_LOCAL_LIB_ROOT;
+PERL_MB_OPT="--install_base \"/${HOME}/perl5\""; export PERL_MB_OPT;
+PERL_MM_OPT="INSTALL_BASE=/${HOME}/perl5"; export PERL_MM_OPT;
 
 # --- LaTeX [Language] ---
 # export TEXDIR='/usr/local/texlive/2018'
@@ -63,8 +63,8 @@ function _pip_completion() {
 compctl -K _pip_completion pip
 
 # # --- Android [Environment] ---
-# export ANDROID_SDK_ROOT="/home/ahellwig/Android/Sdk"
-# export ANDROID_HOME="/home/ahellwig/Android/Sdk"
+# export ANDROID_SDK_ROOT="/${HOME}/Android/Sdk"
+# export ANDROID_HOME="/${HOME}/Android/Sdk"
 
 # --- Ruby [Language] ---
 # RVM

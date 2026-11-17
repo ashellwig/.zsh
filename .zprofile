@@ -60,5 +60,7 @@ path=(
   ~/.local/bin/scripts/zsh          # Locally installed shell scripts (zsh)
   ~/.local/bin/scripts/pwsh         # Locally installed shell scripts (pwsh)
   ~/.zsh/bin                        # zsh scripts
+  ~/.dotnet/tools                   # .NET Core SDK Tools
+  ~/.docker/bin                     # Docker CLI
 )
 

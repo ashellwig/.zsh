@@ -37,5 +37,7 @@ alias show_user_tex_config="cat ${HOME}/.zsh/settings/programmingenvs.zsh | sed 
 alias ls='ls -Fa --color=always'
 alias lsa='ls -Fahl --color=always'
 
-# vim: set et ft=zsh sw=2 ts=2:
+# --- MacOS ---
+alias brewupgradeall='brew update && brew upgrade && brew upgrade --cask --greedy && brew cleanup'
 
+# vim: set et ft=zsh sw=2 ts=2:
