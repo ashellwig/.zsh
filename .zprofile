@@ -17,7 +17,7 @@ export ZDOTDIR="${HOME}/.zsh"
 # SSH
 # source "${ZDOTDIR}/settings/ssh-env.zsh"
 # Browser
-export BROWSER='/Applications/Google Chrome.app'
+export BROWSER='/Applications/Google\ Chrome.app'
 export CHROME_EXECUTABLE="${BROWSER}"
 # Editor
 export EDITOR='vim'
@@ -48,6 +48,7 @@ eval "$(/opt/homebrew/bin/brew shellenv zsh)"
 # Programs
 typeset -U path
 path=(
+  $M2_HOME/bin                      # Maven 3.9
   ~/anaconda3/bin                   # Python
   /bin
   /sbin
@@ -62,5 +63,6 @@ path=(
   ~/.zsh/bin                        # zsh scripts
   ~/.dotnet/tools                   # .NET Core SDK Tools
   ~/.docker/bin                     # Docker CLI
+  ~/.cargo/bin                      # Rust
 )
 

@@ -6,6 +6,7 @@
 autoload ${ZDOTDIR}/functions/zsh-completions/src
 autoload compinit && compinit
 autoload -U +X bashcompinit && bashcompinit # Required for Stack completions
+(( ${+_comps[docker]} )) || compinit
 
 # --- Style ---
 # Cache

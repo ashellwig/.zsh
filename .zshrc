@@ -16,7 +16,9 @@ fpath=(
   ${ZDOTDIR}/functions/zsh-completions/src
   ${ZDOTDIR}/site-functions/
   ${ZDOTDIR}/site-functions/functions/
+  ${HOME}/.docker/completions
 )
+fpath=(≈ $fpath)
 
 for func in $^fpath/*(N-.x:t); do autoload $func; done
 
@@ -55,10 +57,10 @@ fi
 export GPG_TTY=$(tty)
 # iTerm2
 test -e "${HOME}/.iterm2_shell_integration.zsh" && source "${HOME}/.iterm2_shell_integration.zsh"
-
-# vim: set et ts=2 sw=2:
 # The following lines have been added by Docker Desktop to enable Docker CLI completions.
-fpath=(/Users/ashton.hellwig/.docker/completions $fpath)
+
 autoload -Uz compinit
-(( ${+_comps[docker]} )) || compinit
+
 # End of Docker CLI completions
+# vim: set et ts=2 sw=2:
+
